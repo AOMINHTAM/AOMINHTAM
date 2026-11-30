@@ -70,11 +70,11 @@ I am a **Third-Year IT Undergraduate** (2024 – Expected 2028) at Ho Chi Minh C
 ### 📈 GitHub Analytics & Activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=AOMINHTAM&show_icons=true&theme=radical&hide_border=true&title_color=f59e0b&icon_color=f59e0b&count_private=true&hide_rank=true" alt="Ao Minh Tâm's GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AOMINHTAM&layout=compact&theme=radical&hide_border=true&title_color=f59e0b&hide=html,css" alt="Top Languages" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AOMINHTAM&theme=radical" alt="Ao Minh Tâm's GitHub Profile Details &amp; 12-Month Contribution Graph" width="96%" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AOMINHTAM&theme=radical&hide_border=true&background=141321&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b&currStreakNum=f59e0b&sideLabels=e5e7eb&dates=9ca3af" alt="Ao Minh Tâm's GitHub Streak Stats" width="56%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=AOMINHTAM&show_icons=true&theme=radical&hide_border=true&title_color=f59e0b&icon_color=f59e0b&count_private=true&hide_rank=true&hide=issues,contribs&show=prs_merged,prs_merged_percentage" alt="Ao Minh Tâm's GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AOMINHTAM&layout=compact&theme=radical&hide_border=true&title_color=f59e0b&hide=html,css" alt="Top Languages" width="48%" />
 </p>
 
 ---
