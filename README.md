@@ -16,8 +16,8 @@ I am a **Third-Year IT Undergraduate** (2024 – Expected 2028) at Ho Chi Minh C
 | :--- | :--- |
 | **Data Analytics & BI** | `SQL (Joins, CTEs, Window Functions)` • `Python (Pandas, NumPy, SciPy, mlxtend)` • `Power BI (DAX, Power Query)` • `Microsoft Excel` |
 | **Visualization & Methods** | `Plotly (Sankey, Funnel)` • `Seaborn` • `Matplotlib` • `squarify` • `RFM` • `Cohort Retention` • `Apriori` • `Pareto ABC` • `IQR Auditing` |
-| **Cloud & Warehousing** | `AWS (CloudFormation IaC, S3 Versioning, SQS + DLQ, CloudWatch, SNS, Redshift Serverless, IAM)` • `Snowflake Data Cloud` |
-| **Orchestration, Modeling & CI** | `Apache Airflow 3 (AssetWatcher, Astro CLI, Cosmos)` • `dbt Core` • `Kimball Star Schema` • `Docker` • `GitHub Actions CI (Ruff, cfn-lint, Pytest)` |
+| **Cloud & Warehousing** | `AWS (CloudFormation IaC, S3 Versioning, SQS + DLQ, CloudWatch, SNS, Redshift Serverless, IAM)` • `Snowflake Data Cloud` • `DuckDB ($0 Dual-Target)` |
+| **Orchestration, Modeling & CI** | `Apache Airflow 3 (AssetWatcher, Astro CLI, Cosmos)` • `dbt Core & MetricFlow Semantic Layer` • `Kimball Star Schema` • `Docker` • `GitHub Actions CI (Ruff, cfn-lint, SQLFluff, Pytest)` |
 
 ---
 
@@ -33,9 +33,9 @@ I am a **Third-Year IT Undergraduate** (2024 – Expected 2028) at Ho Chi Minh C
 ### 📂 Featured Open-Source Technical Projects
 
 #### 🏗️ 1. Cloud Data Engineering Pipelines
-* **[aws-data-pipeline](https://github.com/AOMINHTAM/aws-data-pipeline)** *(V5.0.1 — CloudFormation IaC, Event-Driven ELT & CloudOps)*
-  * *Stack: AWS (CloudFormation, S3, SQS + DLQ, CloudWatch, SNS, Redshift Serverless, IAM), Airflow 3 (`AssetWatcher`, Cosmos), dbt Core, Docker, Pytest*
-  * Provisioned declarative AWS CloudFormation IaC (15 core + 4 conditional resources) ingesting **99,441 Olist orders** (`~120 MB`). Replaced cron polling with **Airflow 3 `AssetWatcher`** (`20s` SQS Long Polling, 0 empty runs), Two-Phase DB-atomic `TEMP TABLE` swaps with CSV header &amp; empty-stage guards, `ops.pipeline_ingestion_audit` + At-Least-Once Safe ACK (`900s`), SQS DLQ (`maxReceiveCount=3`), 4 CloudWatch Alarms + SNS email (**5.0.0** live-verified on AWS `17/17` tasks + `11` dbt schema tests + DLQ Redrive; **5.0.1** passing `21/21` Python unit tests + `3` DAG tests + offline `dbt parse` in CI).
+* **[aws-data-pipeline](https://github.com/AOMINHTAM/aws-data-pipeline)** *(V5.4.0 — CloudFormation IaC, Event-Driven ELT, Star Schema & MetricFlow)*
+  * *Stack: AWS (CloudFormation, S3, SQS + DLQ, CloudWatch, SNS, Redshift Serverless, IAM), Airflow 3 (`AssetWatcher`, Cosmos), dbt Core & MetricFlow, DuckDB ($0), Docker, SQLFluff, Pytest*
+  * Provisioned declarative AWS CloudFormation IaC (15 core + 4 conditional resources) ingesting **99,441 Olist orders** (`112,650` items, `96,096` unique buyers). Replaced cron polling with **Airflow 3 `AssetWatcher`** (`20s` SQS Long Polling, 0 empty runs), S3 `VersionId` copy pinning + hex `sequencer` ordering, Two-Phase DB-atomic `TEMP TABLE` swaps, `ops.pipeline_ingestion_audit` + Safe ACK (`900s`), SQS DLQ (`maxReceiveCount=3`), 4 CloudWatch Alarms + SNS email. Built a **2-Fact / 3-Dim Kimball Star Schema** (`DISTKEY`/`SORTKEY`) + **36-metric dbt MetricFlow Semantic Layer** across **Redshift Serverless & DuckDB (`$0`)** — **LIVE-verified** (`161` 3-layer dbt tests; Redshift full-refresh `PASS=74` & incremental `PASS=63`; DuckDB `PASS=174, WARN=1`) plus `28/28` unit tests, `5/5` DAG pytests, `Ruff`, `cfn-lint`, and `SQLFluff` in CI.
 * **[dbt-snowflake-data-pipeline](https://github.com/AOMINHTAM/dbt-snowflake-data-pipeline)**
   * *Stack: Snowflake, dbt Core, Apache Airflow (Astronomer Cosmos), Docker, Python, SQL*
   * Automated cloud ELT platform orchestrating Snowflake transformations via containerized Airflow &amp; Astronomer Cosmos inside an isolated `dbt_venv` on TPC-H benchmark data, materializing Medallion Staging &amp; pre-joined Kimball Star Schema marts with automated schema/referential checks.
@@ -70,8 +70,11 @@ I am a **Third-Year IT Undergraduate** (2024 – Expected 2028) at Ho Chi Minh C
 ### 📈 GitHub Analytics & Activity
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=AOMINHTAM&show_icons=true&theme=radical&hide_border=true&title_color=f59e0b&icon_color=f59e0b&count_private=true" alt="Ao Minh Tâm's GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=AOMINHTAM&show_icons=true&theme=radical&hide_border=true&title_color=f59e0b&icon_color=f59e0b&count_private=true&hide_rank=true" alt="Ao Minh Tâm's GitHub Stats" width="48%" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AOMINHTAM&layout=compact&theme=radical&hide_border=true&title_color=f59e0b&hide=html,css" alt="Top Languages" width="48%" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AOMINHTAM&theme=radical&hide_border=true&background=141321&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b&currStreakNum=f59e0b&sideLabels=e5e7eb&dates=9ca3af" alt="Ao Minh Tâm's GitHub Streak Stats" width="56%" />
 </p>
 
 ---
