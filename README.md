@@ -15,6 +15,7 @@
 <a href="https://aominhtam-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=60A5FA" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/ao-minh-tam/"><img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/></a>
 <a href="mailto:aominhtam@gmail.com"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email"/></a>
+<a href="https://cal.com/aominhtam"><img src="https://img.shields.io/badge/Coffee_Chat-0B1120?style=for-the-badge&logo=caldotcom&logoColor=60A5FA" alt="Book a coffee chat on Cal.com"/></a>
 <a href="https://aominhtam-portfolio.vercel.app/assets/Ao-Minh-Tam-Resume.pdf"><img src="https://img.shields.io/badge/Resume_PDF-0B1120?style=for-the-badge&logo=adobeacrobatreader&logoColor=F59E0B" alt="Resume PDF"/></a>
 
 </div>
@@ -35,9 +36,11 @@ focus_areas:
   - Dimensional Modeling & Semantic Layer (Kimball Star Schema, dbt MetricFlow)
   - Business & Product Analytics (RFM, Conversion Funnels, Cohort Retention, Pareto)
 
-credentials:
+credentials: # 23 verified credentials total
+  - Google Advanced Data Analytics Professional Certificate v.2 (Credly)
+  - Google Data Analytics Professional Certificate v.3 (Credly)
+  - Google Business Intelligence Professional Certificate v.2 (Credly)
   - dbt Fundamentals — Verified Credential (dbt Labs)
-  - Google Data Analytics Specialization (Coursera)
   - AI Career Readiness Training (ASEAN Foundation & LinkedIn)
 ```
 
@@ -72,6 +75,14 @@ credentials:
       <sub><code>Flagship DA</code> · Python, Pandas, Plotly Funnel, Seaborn</sub><br/><br/>
       Audited <strong>472,871</strong> sessions &amp; <strong>32,313</strong> orders, uncovering a <strong>66%</strong> checkout drop-off and a high-converting SKU starved of views.<br/><br/>
       <a href="https://aominhtam-portfolio.vercel.app/projects/product-funnel.html">Case Study →</a> · <a href="https://github.com/AOMINHTAM/product-conversion-funnel-analysis">Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>🧱 Olist dbt Analytics Engineering Practice Lab</strong><br/>
+      <sub><code>AE Practice Lab</code> · dbt Core 1.12, DuckDB, Model Contracts, Unit Tests, SCD2, SQLFluff</sub><br/><br/>
+      Built a local Star Schema across <strong>5 engineering tickets</strong>: <strong>14</strong> models (7 staging, 3 <code>1-N → 1-1</code> intermediate, 4 marts), <code>snap_customers</code> SCD2, <strong>2</strong> enforced Model Contracts, <strong>3</strong> dbt unit tests, and <strong>115</strong> data/reconciliation tests.<br/><br/>
+      <a href="https://aominhtam-portfolio.vercel.app/projects/olist-dbt-ae-lab.html">Case Study →</a> · <a href="https://github.com/AOMINHTAM/olist-dbt-ae-lab">Repo</a>
     </td>
   </tr>
 </table>
